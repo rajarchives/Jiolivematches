@@ -21,3 +21,8 @@ https://wbd.skandha.tv/TLC_HD_India/TLC_HD_India.isml/.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/75364a7b9f09477b9ee80016a6440b6b/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| MOVIES",&Pictures HD
 https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd
 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8e4f211c2fa4cf586f9a12d402e4ec8:2b224c4e0aabe6dee52041b62b9bb710
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6ce923e690114400bcdc43ea7a3b27be/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| ENTERTAINMENT",&TV HD
+https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd
+
