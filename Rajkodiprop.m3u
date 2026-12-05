@@ -161,6 +161,13 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_HD/hls_fta/Sansad_TV_
 #EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f6ace40e05bd435184b232ca5d67fc62/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Sansad TV 2 HD
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/hls_fta/Sansad_TV_2_HD.m3u8
 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5360e12d4bb2519a9148d1089a55908d:7e8f500cef51595f3d43acafab1a8fb4
+#EXTINF:-1 tvg-id="144" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsHD.png" group-logo="https://img.media.jio.com/imagespublic/logos/jiotvplus.png" group-title="Jiotv+"| Entertainment",Colors HD
+https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsHD_MOB/WDVLive/index.mpd
+
+
+
 
 
 
