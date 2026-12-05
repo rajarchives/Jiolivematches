@@ -31,3 +31,104 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| MOVIES",ANMOL CINEMA 2
 https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd
 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03b65958e6314021b11f2f343d209c01:9dcdefdf2e50f2fb6d9404cb868f6fb9
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Music",Big Magic
+https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4aa1b7712f4946d49e8b7e3735d0b014:d2d9c988177fbab3b36510ad85123e46
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/81f431adc0714cff84be95b33d9b1b83/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Et Now
+https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=371df2f8c5b84fdb83c2ef1460037740:a12aba4fd8b8a07d4cf4612a70950aca
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Sports",Unite8 Sports 1 HD
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e1d3192820b64cdd900c9f1303a87b9e:fe62bc6b2f8765e0e1833c6f6315dc84
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Sports",Unite8 Sports 2 HD
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4a366ae3183b4004ba07a895a624835f:b1c67d38e2b6e4fbb75033ed532219f3
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| News",Wion
+https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=484db8870d3d4969b7fcd46632ebd731:cba95737168ce549b657bc1f00393fb0
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Movies",Zee Action
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=21d4921ab04c4646920d32e9f9ad728d:54bb8209ea8ed7b6198be7b03d3acc39
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fa440859759342b48006f01bf79df2b6/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Zee Anmol
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ee1515f697a4e0989936a79c535618e:b173a330d0a0420d62f00e93f337babe
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Movies",Zee Anmol Cinema
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4db335cfe6004e9186d804948d9afaf9:410d8a22513bfcd76de41e1b93e2a2d3
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Movies",Zee Bollywood
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0f49ba7d39fe45369e49c66e63b82201:a5b8ed3a772148eb89d23f1fea2231bd
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/0eee91d012274ebd863d40ddfb7e497d/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| News",Zee Business
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3168e641a9514f9dae70d6e94ec49e6f:772b6e1f00d4235d483a8a08a6f95654
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c91e031d66e1443a9412978290a260db/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Movies",Zee Cinema HD
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6806204f260e459b8f595fc0e8971a24:d7799f03c9b035440ef9e1e42eb2f7c2
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97ff8066a4d945d0ad72764a1f58762b/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Movies",Zee Classic
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=87128c175630408e91c55a80e2293c45:f94a08145052cd7a246f4cb2d70dfc03
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ce7d48501c344dbb9fbcbd227a9fc6c7/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Zee Delhi NCR Haryana
+https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=775cd0576c384532a1a80bb7af70264c:09f7f80cea00b766fbae4843da9a1817
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/128fce7a4db546efa5ba4eae006e0816/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| News",Zee News
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2db30c16db284190bb6796974a7f5ea8:dce657016e5f75ef4b3b315618ada8fa
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6f2eafd18aa04eb8a8e9e712d7f68929/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Zee Punjab Haryana Himachal
+https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/dash/ZEE_PUNJAB_HARYANA_HIMACHAL.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=16d4f85ddcf34ee5bfd666f49795641b:1da7eeaf595c90453834ea13bc1ecc8a
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/600751eb0b714c9992c92d8bfc78e814/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",ZEE PUNJABI
+https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=17d992f5e9794e17b45ed96ea38da8c6:7ac70d1a3801499966dae1c36fe5ceac
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",ZEE PUNJABI
+https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0637430f67d3422cba290675f4e7fa42:466be9b522ca65c153e913fab23ca2ee
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/180b6b1cab5e4dd4bd44f50d80045491/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Zee Zest
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f29172afc3574357bbee56e214e8f5ee:68e812a4caa4e28b1ea599bfce030317
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8ec419e798e644fca91ae4e11f182a1c/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Zing
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=112990afe16c47ef9e3a13232ee6da36:e8ec2992e190423a653de176f076d260
+#EXTINF:-1 tvg-id="" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f84de3464c0a4609ac222605bd3b3bfe/version/0" group-logo="https://techvorm.com/wp-content/uploads/2025/09/Image-9-9-25-at-01.49-scaled.jpeg" group-title="VZY TV"| Entertainment",Zoom
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zoom/dash/Zoom.mpd
+
+
